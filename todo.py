@@ -32,12 +32,9 @@ class TodoManager:
             created = t.get("created", "")
             print(f"{i}. [{status}] {t['description']} {urgent} - created: {created}")
 
-    def add_task(self, description):
-        # TODO:
-        # 1. Adicionar um novo parâmetro 'urgent=False' a esta função
-        # 2. Guardar no dicionário da tarefa a chave 'urgent': urgent
-        # 3. Atualizar chamadas em main.py para passar esse parâmetro
+    def add_task(self, description, urgent=False):
         task = {
+            "urgent": urgent,
             "description": description,
             "done": False,
             # 'urgent' não está presente - é aqui que os alunos devem adicionar
