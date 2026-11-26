@@ -2,7 +2,7 @@
 import sys
 from todo import TodoManager
 
-WELCOME = "Simple TODO A"  
+WELCOME = "Simple TODO 676767"  
 
 def print_usage():
     print("Usage: python3 main.py [list|add|done|remove] [args...]")
