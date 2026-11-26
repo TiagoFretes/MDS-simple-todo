@@ -25,19 +25,15 @@ def main():
     if cmd == "list":
         manager.list_tasks()
     elif cmd == "add":
-        # TODO:
-        # 1. Verificar se o utilizador passou o argumento --urgent
-        # 2. Passar essa informação para o método add_task(...)
-        # 3. Alterar o JSON para guardar um campo "urgent": true/false
-        #
-        # Atualmente o suporte a "urgent" NÃO está implementado.
+        
         args = sys.argv[2:]
+        urgent = ("--urgent" in args)
         if not args:
             print("Error: missing description")
             return
         description = " ".join(args)
         # Por enquanto, chama add_task sem o parâmetro urgent (default).
-        manager.add_task(description)
+        manager.add_task(description,urgent)
     elif cmd == "done":
         if len(sys.argv) < 3:
             print("Error: missing id")
